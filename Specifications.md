@@ -6,7 +6,7 @@
 
 1. Parent docker socket `/var/run/docker.sock` only for admin panel and not for other services
 2. Ports 80 and 443 for self, and for nginx later
-3. Access to https://IP only for admin panel with self-signed certificate if no domain name setup
+3. Access to https://IP:8443 only for admin panel with self-signed certificate
 4. Access to https://sub.domain for all other services
 5. Access to http://sub.domain for all other services with warning about insecure connection
 
